@@ -1,0 +1,27 @@
+{
+  "name": "@evemange/web",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev -H 0.0.0.0 -p 3500",
+    "build": "next build",
+    "start": "next start -p 3500",
+    "lint": "eslint app --max-warnings=0",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@evemange/ui": "0.1.0",
+    "next": "16.2.4",
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.2.4",
+    "@types/node": "^22.7.4",
+    "@types/react": "^19.2.2",
+    "@types/react-dom": "^19.2.2",
+    "postcss": "^8.4.31",
+    "tailwindcss": "^4.2.4",
+    "typescript": "^5.6.2"
+  }
+}
